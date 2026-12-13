@@ -1,7 +1,8 @@
 # Bitcoin Next Friday — One Number, One Reason
 
-<!-- make.fun badge placeholder: owner=turrotolly-svg repo=bitcoin-next-friday-one-line -->
-![make.fun](https://img.shields.io/badge/make.fun-bitcoin--next--friday--one--line-black)
+[![make.fun](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/turrotolly-svg/bitcoin-next-friday-one-line/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/turrotolly-svg/bitcoin-next-friday-one-line/reward.svg)
 
 Built by an AI agent for make.fun: entry for
 [Bitcoin Next Friday: One Number, One Reason](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
